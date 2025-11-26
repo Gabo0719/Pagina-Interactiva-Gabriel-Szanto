@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Studio - Portfolio de Gabriel Szanto</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">✨ Creative Studio</div>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <nav id="mainNav">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mi">Sobre Mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <div class="banner" id="bannerCanvas"></div>
+
+    <section id="inicio">
+        <div class="canvas-container" id="canvas3d"></div>
+    </section>
+
+    <section class="main-note">
+        <h2>Creando Experiencias Digitales Únicas</h2>
+        <div class="main-note-content">
+            <div>
+                <p>En Creative Studio, combino tecnología de vanguardia con creatividad sin límites. Mi trabajo se enfoca en crear experiencias digitales que cautivan, inspiran y generan resultados tangibles para cada proyecto.</p>
+                <p style="margin-top: 1rem;">Especializado en diseño web, desarrollo interactivo, motion graphics y experiencias 3D, transformo ideas en realidades digitales impactantes que conectan con las audiencias.</p>
+                <p style="margin-top: 1rem;">Cada proyecto es una oportunidad para explorar nuevas técnicas, experimentar con tecnologías emergentes y crear algo verdaderamente memorable.</p>
+            </div>
+            <div id="canvas2d"></div>
+        </div>
+    </section>
+
+    <section class="team" id="sobre-mi">
+        <h2>Sobre Mí</h2>
+        <div class="about-content">
+            <img src="Imagen de WhatsApp 2024-10-21 a las 22.21.38_1b41b21f.jpg" alt="Gabriel Szanto" class="about-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="team-photo" style="display: none;">GS</div>
+            <div class="about-text">
+                <h3>Gabriel Szanto</h3>
+                <p><strong style="color: #667eea;">Diseñador Multimedial & Desarrollador Creativo</strong></p>
+                <p>Con una pasión por la tecnología y el diseño, me especializo en crear experiencias digitales innovadoras que combinan estética y funcionalidad.</p>
+                <p>Mi enfoque se centra en el diseño visual, la estrategia de marca y el desarrollo frontend, siempre buscando superar las expectativas y crear soluciones que marquen la diferencia.</p>
+                <p>Experto en JavaScript, WebGL, P5.js y experiencias interactivas inmersivas. Me dedico a transformar conceptos creativos en interfaces intuitivas y atractivas que centran la experiencia en el usuario.</p>
+                <p>Mi experiencia abarca desde el diseño UX/UI hasta la creación de mundos virtuales y animaciones cinematográficas, siempre con un ojo puesto en los detalles y la calidad.</p>
+                <div class="skills">
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">P5.js</span>
+                    <span class="skill-tag">WebGL</span>
+                    <span class="skill-tag">HTML5 & CSS3</span>
+                    <span class="skill-tag">UX/UI Design</span>
+                    <span class="skill-tag">Motion Graphics</span>
+                    <span class="skill-tag">3D Animation</span>
+                    <span class="skill-tag">Diseño Responsive</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio">
+        <h2 id="proyectos">Proyectos Destacados</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-image">🎨</div>
+                <div class="portfolio-info">
+                    <h3>Identidad Visual Corporativa</h3>
+                    <p>Desarrollo completo de marca para startup tecnológica, incluyendo logo, paleta de colores y guías de estilo.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">🌐</div>
+                <div class="portfolio-info">
+                    <h3>Sitio Web Interactivo</h3>
+                    <p>Landing page con animaciones 3D y experiencias inmersivas usando WebGL y P5.js.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">📱</div>
+                <div class="portfolio-info">
+                    <h3>App Móvil de Fitness</h3>
+                    <p>Diseño UX/UI completo para aplicación de entrenamiento personal con tracking de progreso.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">🎬</div>
+                <div class="portfolio-info">
+                    <h3>Motion Graphics Promocional</h3>
+                    <p>Video animado de 60 segundos para campaña de lanzamiento de producto.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">🎮</div>
+                <div class="portfolio-info">
+                    <h3>Experiencia 3D Interactiva</h3>
+                    <p>Instalación virtual para evento corporativo con navegación inmersiva en tiempo real.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">📊</div>
+                <div class="portfolio-info">
+                    <h3>Dashboard Analítico</h3>
+                    <p>Interfaz de visualización de datos con gráficos interactivos y diseño intuitivo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2 id="servicios">Servicios Profesionales</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>Diseño Web</h3>
+                <p>Sitios web modernos, responsive y optimizados para conversión con las últimas tecnologías.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Apps Móviles</h3>
+                <p>Diseño de interfaces para aplicaciones nativas y multiplataforma con UX excepcional.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎬</div>
+                <h3>Motion Graphics</h3>
+                <p>Animaciones y videos que cuentan historias memorables y capturan la atención.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🌟</div>
+                <h3>Branding</h3>
+                <p>Identidades visuales completas que conectan con tu audiencia y destacan tu marca.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎮</div>
+                <h3>Experiencias 3D</h3>
+                <p>Mundos virtuales interactivos, visualizaciones inmersivas y contenido WebGL avanzado.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Desarrollo Frontend</h3>
+                <p>Código limpio, optimizado y mantenible usando las mejores prácticas de la industria.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎯</div>
+                <h3>Consultoría UX</h3>
+                <p>Análisis y mejora de experiencias de usuario basado en investigación y datos.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚀</div>
+                <h3>Prototipado Rápido</h3>
+                <p>Validación rápida de ideas mediante prototipos interactivos de alta fidelidad.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📚</div>
+                <h3>Auditoría Digital</h3>
+                <p>Evaluación completa de tu presencia digital con análisis detallado y recomendaciones de mejora.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Optimización Web</h3>
+                <p>Mejora de velocidad, rendimiento y SEO para garantizar la mejor experiencia de usuario.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2 id="contacto">Trabajemos Juntos</h2>
+        <div class="contact-content">
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">¿Tienes un proyecto en mente? Me encantaría escuchar tu idea y ayudarte a hacerla realidad.</p>
+            <div class="contact-info">
+                <a href="mailto:gabriel.szanto@davinci.edu.ar" class="contact-item" style="text-decoration: none; color: inherit;">
+                    <div class="contact-icon">📧</div>
+                    <p><strong>Email</strong></p>
+                    <p>gabriel.szanto@davinci.edu.ar</p>
+                </a>
+                <a href="https://www.linkedin.com/in/gabriel-szanto-367697264" target="_blank" class="contact-item" style="text-decoration: none; color: inherit;">
+                    <div class="contact-icon">💼</div>
+                    <p><strong>LinkedIn</strong></p>
+                    <p>Gabriel Szanto</p>
+                </a>
+                <a href="https://www.behance.net/" target="_blank" class="contact-item" style="text-decoration: none; color: inherit;">
+                    <div class="contact-icon">🎨</div>
+                    <p><strong>Behance</strong></p>
+                    <p>@gabrielszanto</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>Nombre:</strong> Gabriel Szanto</p>
+        <p><strong>Carrera:</strong> Diseño Multimedial</p>
+        <p><strong>Materia:</strong> Diseño y Programación Web I</p>
+        <p><strong>Turno:</strong> Noche | <strong>Comisión:</strong> DMN3BV</p>
+        <p><strong>Docente:</strong> Omar Toyos</p>
+        <p><strong>Cursada:</strong> Noviembre 2025</p>
+    </footer>
+
+    <script src="sketch.js"></script>
+</body>
+</html>
